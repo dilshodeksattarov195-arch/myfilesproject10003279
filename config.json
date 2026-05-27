@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricsferify",
+        "uuid": 17263935,
+        "checksum": "pkqhmw"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
